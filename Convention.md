@@ -1,10 +1,10 @@
-## 팀 컨벤션
+## Team Rules
 **히딩크 모드 도입**
 - 모두가 서로에게 반말 모드
 - PR도 반말로
 - 존댓말하면 패널티 (구현해야하는 컴포넌트 추가)
 
-## 코드 컨벤션
+## Coding Conventions
 ### Props 관리
 - ✅ 모든 props bypass 방식으로 확정
 - ✅ forwardRef 사용 확정
@@ -16,8 +16,7 @@
 ### package 하위 폴더 네이밍
 - kebab-case 사용 확정 (ex. `packages/reset-css`)
 
-## 디자인 시스템
-
+## Design System
 ### 색상 토큰
 - 직관적인 색상명 사용 (ex. surface → black)
 - chakra-ui의 색상 정의를 기본으로 채택
